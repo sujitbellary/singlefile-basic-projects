@@ -1,1 +1,2 @@
-print("Hi. This is Sujit Ballari. I love CODING!");
+print("Hi. This is Sujit Ballari.");
+print("I love CODING!");
